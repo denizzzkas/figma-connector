@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.15.1",
+  "sdk_version": "6.19.7",
   "app_id": "figma-connector",
   "version": "1.0.0",
   "name": "Figma Connector",
@@ -1273,7 +1273,9 @@
       "tree": {},
       "icon": "KeyRound",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "figma_connector_status",
@@ -1283,6 +1285,8 @@
       "icon": "Figma",
       "refresh": "manual",
       "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60,
       "default_width": 320,
       "min_width": 280
     }
