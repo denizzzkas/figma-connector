@@ -27,7 +27,7 @@ def _ctx(with_token: bool = True) -> "Context":
 
 def test_extension_registered():
     assert ext.app_id == "figma-connector"
-    assert ext.version == "1.0.0"
+    assert ext.version == "1.0.1"
     assert ext.display_name and ext.display_name != ext.app_id
     assert len(ext.description) >= 40
     assert "figma_api_key" in ext.secrets

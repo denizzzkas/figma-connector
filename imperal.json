@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "6.19.7",
+  "sdk_version": "6.22.0",
   "app_id": "figma-connector",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Figma Connector",
   "description": "Read-only Figma bridge: paste a file or frame URL and Webbee can look up file structure, inspect a specific node's layers and properties, or export a node as PNG/SVG/PDF. Uses your own Figma Personal Access Token — read scope only, no canvas edits.",
   "icon": "icon.svg",
@@ -1266,17 +1266,6 @@
     }
   ],
   "panels": [
-    {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false,
-      "stale_while_revalidate": true,
-      "cache_ttl": 60
-    },
     {
       "panel_id": "figma_connector_status",
       "slot": "left",

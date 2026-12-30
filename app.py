@@ -5,7 +5,7 @@ from imperal_sdk import Extension, ChatExtension, HealthStatus
 
 ext = Extension(
     "figma-connector",
-    version="1.0.0",
+    version="1.0.1",
     display_name="Figma Connector",
     description=(
         "Read-only Figma bridge: paste a file or frame URL and Webbee can "
